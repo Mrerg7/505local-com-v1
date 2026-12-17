@@ -32,7 +32,7 @@ const {
   breadcrumb,
   article,
   offer = false,
-  noindex = false,
+  noindex = false
 } = Astro.props;
 
 const jsonLd: Record<string, unknown>[] = [
@@ -44,7 +44,7 @@ const jsonLd: Record<string, unknown>[] = [
     url: SITE.url,
     description,
     inLanguage: 'en-US',
-    publisher: { '@id': `${SITE.url}/#organization` },
+    publisher: { '@id': `${SITE.url}/#organization` }
   },
   {
     '@context': 'https://schema.org',
@@ -55,45 +55,35 @@ const jsonLd: Record<string, unknown>[] = [
     url: SITE.url,
     logo: {
       '@type': 'ImageObject',
-      url: `${SITE.url}/favicon.svg`,
+      url: `${SITE.url}/favicon.svg`
     },
     description: SITE.description,
     areaServed: [
       { '@type': 'City', name: 'Albuquerque' },
       { '@type': 'City', name: 'Santa Fe' },
       { '@type': 'City', name: 'Rio Rancho' },
-      { '@type': 'AdministrativeArea', name: 'New Mexico' },
+      { '@type': 'AdministrativeArea', name: 'New Mexico' }
     ],
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'sales',
       email: SITE.email,
-      availableLanguage: 'English',
-    },
-  },
+      availableLanguage: 'English'
+    }
+  }
 ];
 
 if (offer) {
   jsonLd.push({
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    "@type": "Thing",
     name: '505Local.com domain name',
     description:
       'Premium geo-local exact-match .com domain for the New Mexico 505 area code. Suited to hyperlocal platforms, directories, tourism brands, and Albuquerque / Santa Fe businesses.',
     url: SITE.url,
     category: 'Domain name',
     image: [ogImage],
-    sku: '505local-com-domain',
-    brand: { '@type': 'Brand', name: SITE.name },
-    offers: {
-      '@type': 'Offer',
-      availability: 'https://schema.org/InStock',
-      itemCondition: 'https://schema.org/NewCondition',
-      url: `${SITE.url}/#acquire`,
-      priceCurrency: 'USD',
-      seller: { '@id': `${SITE.url}/#organization` },
-      description: 'Serious offers considered. Secure escrow transfer recommended.',
-    },
+    sku: '505local-com-domain'
   });
 }
 
@@ -110,7 +100,7 @@ if (article) {
     author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
     publisher: { '@id': `${SITE.url}/#organization` },
     mainEntityOfPage: `${SITE.url}${article.path}`,
-    image: [ogImage],
+    image: [ogImage]
   });
 }
 
@@ -122,8 +112,8 @@ if (breadcrumb && breadcrumb.length > 1) {
       '@type': 'ListItem',
       position: index + 1,
       name: crumb.name,
-      item: `${SITE.url}${crumb.path}`,
-    })),
+      item: `${SITE.url}${crumb.path}`
+    }))
   });
 }
 
@@ -134,8 +124,8 @@ if (faq && faq.length > 0) {
     mainEntity: faq.map((item) => ({
       '@type': 'Question',
       name: item.question,
-      acceptedAnswer: { '@type': 'Answer', text: item.answer },
-    })),
+      acceptedAnswer: { '@type': 'Answer', text: item.answer }
+    }))
   });
 }
 ---
