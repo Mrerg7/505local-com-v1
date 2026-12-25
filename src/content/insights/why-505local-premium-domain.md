@@ -34,6 +34,6 @@ Consumers default to .com for trust and type-in traffic. In relationship-driven 
 
 ## Acquisition
 
-505Local.com is available now. Serious offers are handled confidentially through [sales@desertrich.com](mailto:sales@desertrich.com) with Escrow.com or equivalent recommended for transfer.
+505Local.com is available now. Serious offers are handled confidentially through [sales@desertrich.com](mailto:sales@desertrich.com) with transfer through an escrow provider chosen by buyer and seller.
 
 *Valuation commentary is opinion based on publicly observable market patterns, not an appraisal or investment advice.*

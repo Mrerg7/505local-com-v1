@@ -23,60 +23,14 @@ import { SITE } from '../data/site';
       </button>
     </div>
 
-    <form id="offerForm" class="p-5 sm:p-8 space-y-5 sm:space-y-6">
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-        <div>
-          <label class="block text-xs font-semibold tracking-wider text-slate-600 mb-1.5" for="fullName">FULL NAME</label>
-          <input type="text" id="fullName" name="fullName" autocomplete="name" required class="w-full border border-slate-300 focus:border-slate-900 rounded-2xl px-5 py-3 text-base sm:text-sm outline-none transition-colors min-h-12" placeholder="Alex Rivera" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold tracking-wider text-slate-600 mb-1.5" for="email">EMAIL ADDRESS</label>
-          <input type="email" id="email" name="email" autocomplete="email" required class="w-full border border-slate-300 focus:border-slate-900 rounded-2xl px-5 py-3 text-base sm:text-sm outline-none transition-colors min-h-12" placeholder="you@company.com" />
-        </div>
-      </div>
-
-      <div>
-        <label class="block text-xs font-semibold tracking-wider text-slate-600 mb-1.5" for="phone">PHONE (OPTIONAL &mdash; FOR SERIOUS OFFERS)</label>
-        <input type="tel" id="phone" name="phone" autocomplete="tel" class="w-full border border-slate-300 focus:border-slate-900 rounded-2xl px-5 py-3 text-base sm:text-sm outline-none transition-colors min-h-12" placeholder="(505) 555-0199" />
-      </div>
-
-      <div>
-        <label class="block text-xs font-semibold tracking-wider text-slate-600 mb-1.5" for="intendedUse">INTENDED USE / VISION</label>
-        <select id="intendedUse" name="intendedUse" required class="w-full border border-slate-300 focus:border-slate-900 rounded-2xl px-5 py-3 text-base sm:text-sm outline-none transition-colors bg-white min-h-12">
-          <option value="">Select an option...</option>
-          <option value="Build the 505 Local Platform (news, directory, events, deals, tourism)">Build the 505 Local Platform (news, directory, events, deals, tourism)</option>
-          <option value="Brand my local business or professional practice in New Mexico">Brand my local business or professional practice in New Mexico</option>
-          <option value="Real estate, home services, or contractor branding">Real estate, home services, or contractor branding</option>
-          <option value="Investment / domain portfolio">Investment / domain portfolio</option>
-          <option value="Other (please describe below)">Other (please describe below)</option>
-        </select>
-      </div>
-
-      <div>
-        <label class="block text-xs font-semibold tracking-wider text-slate-600 mb-1.5" for="offerAmount">YOUR OFFER (USD)</label>
-        <div class="relative">
-          <div class="absolute left-5 top-1/2 -translate-y-1/2 text-lg text-slate-400">$</div>
-          <input type="text" id="offerAmount" name="offerAmount" inputmode="numeric" required placeholder="9500" class="w-full border border-slate-300 focus:border-slate-900 rounded-2xl pl-9 pr-5 py-3 text-base sm:text-sm font-mono outline-none transition-colors min-h-12" />
-        </div>
-        <div class="text-[10px] text-slate-500 mt-1.5 px-1">All serious offers will be carefully considered. We recommend using escrow.</div>
-      </div>
-
-      <div>
-        <label class="block text-xs font-semibold tracking-wider text-slate-600 mb-1.5" for="message">MESSAGE OR ADDITIONAL DETAILS</label>
-        <textarea id="message" name="message" rows="3" class="w-full border border-slate-300 focus:border-slate-900 rounded-3xl px-5 py-3 text-base sm:text-sm outline-none transition-colors resize-y" placeholder="Briefly tell us about your plans for 505Local.com..."></textarea>
-      </div>
-
-      <div class="pt-2">
-        <button type="submit"
-                class="w-full flex items-center justify-center gap-x-2 bg-slate-900 hover:bg-black active:bg-slate-950 transition-colors text-white font-semibold py-4 rounded-2xl text-sm tracking-wider min-h-12">
-          <span>SUBMIT CONFIDENTIAL OFFER</span>
-        </button>
-
-        <div class="text-center mt-4">
-          <div class="text-xs text-slate-500">Or email directly: <a href={`mailto:${SITE.email}`} class="font-medium text-slate-700 hover:underline">{SITE.email}</a></div>
-        </div>
-      </div>
-    </form>
+    <div class="p-5 sm:p-8 space-y-5 text-center">
+      <p class="text-sm text-slate-600 leading-relaxed">
+        Serious offers considered. Send your confidential offer directly by email — transfer is completed through an escrow provider chosen by buyer and seller.
+      </p>
+      <a href="mailto:sales@desertrich.com?subject=Offer%3A%20505local.com" class="w-full flex items-center justify-center gap-x-2 bg-slate-900 hover:bg-black transition-colors text-white font-semibold py-4 rounded-2xl text-sm tracking-wider min-h-12">
+        EMAIL SALES@DESERTRICH.COM
+      </a>
+    </div>
   </div>
 </div>
 

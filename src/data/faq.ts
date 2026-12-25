@@ -14,7 +14,7 @@ export const HOME_FAQ: FaqItem[] = [
   {
     question: 'How does the domain transfer work?',
     answer:
-      'After price is agreed in writing, funds are deposited with a licensed escrow provider such as Escrow.com. The domain is registered at Cloudflare and transfers via push or auth code, typically within 1–3 business days after funds clear. Escrow releases payment once you confirm control.',
+      'After price is agreed in writing, funds are deposited with an escrow provider chosen by buyer and seller. The domain is registered at Cloudflare and transfers via push or auth code, typically within 1–3 business days after funds clear. Escrow releases payment once you confirm control.',
   },
   {
     question: 'Who is the ideal buyer for 505Local.com?',

@@ -22,7 +22,7 @@ You receive a confidential reply within 24–48 hours.
 
 ## Step 2 — Agree terms and open escrow
 
-Once price is agreed in writing, both sides open a transaction with a licensed escrow provider such as Escrow.com (or Dan.com / attorney escrow if preferred). Funds are deposited and held — the domain does not move until escrow confirms payment is secured.
+Once price is agreed in writing, both sides open a transaction with an escrow provider chosen by buyer and seller. Funds are deposited and held — the domain does not move until escrow confirms payment is secured.
 
 ## Step 3 — Transfer and release
 
